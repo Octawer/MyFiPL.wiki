@@ -1,0 +1,1 @@
+[Memoria](https://github.com/Octawer/MyFiPL/blob/master/doc/10%20Memoria/Memoria.pdf)
